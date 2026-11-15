@@ -1,5 +1,5 @@
 {
-  "$schema": "./.github/pushplay/manifest.schema.json",
+  "$schema": "https://raw.githubusercontent.com/Visual-Zone-Development/pushplay-kit/v1/schema/manifest.schema.json",
   "id": "word-rally",
   "name": "Word Rally",
   "description": "Three quick word games against the clock: trace words through a letter grid, crack as many hidden five-letter words as you can, and build words from seven letters. Play alone for a best score, or host a room and battle up to seven friends live.",
