@@ -1,4 +1,4 @@
-// pushplay runtime v10 — replaced by `npm run update-kit`; don't edit, extend from game.js.
+// pushplay runtime v10 — replaced by `update-runtime`; don't edit, extend from game.js.
 //
 // The online lobby: Quick match / Host / Join, the open-games list and the waiting room, all
 // on a controller (A chooses, B goes back; the game's own pause menu handles Start / Esc).

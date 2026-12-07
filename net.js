@@ -1,4 +1,4 @@
-// pushplay runtime v10 — replaced by `npm run update-kit`; don't edit, extend from game.js.
+// pushplay runtime v10 — replaced by `update-runtime`; don't edit, extend from game.js.
 //
 // Online play: connects to the shared relay, runs rooms (host / join / quick match), and keeps
 // one shared state object in sync. Shared by every online game; don't edit it per game (the
