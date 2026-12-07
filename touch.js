@@ -1,4 +1,4 @@
-// pushplay runtime v11 — replaced by `npm run update-kit`; don't edit, extend from game.js.
+// pushplay runtime v11 — replaced by `update-runtime`; don't edit, extend from game.js.
 //
 // On-screen controls for touch-only play (phones, tablets without a controller): a floating
 // stick under the left thumb and up to four round buttons under the right thumb. They feed

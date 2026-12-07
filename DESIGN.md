@@ -2,7 +2,7 @@
 
 > Three quick word games against the clock, behind one hub: trace words through a grid (Tangle), race to crack a hidden five-letter word (Lockword), and build words from seven letters (Petal). Play alone for a best score, or host a room and battle friends live.
 
-*Status: shipped · Version: 1.3.0*
+*Status: shipped · Version: 1.3.1*
 
 ## Kickoff
 | Topic | Answer |
@@ -87,6 +87,7 @@ stateDiagram-v2
 - Rungs, Jumble and Hunt are not built.
 
 ## Changelog
+- 1.3.1: runtime files updated to kit v46, so on a TV (and other slow devices) the game draws one device pixel per screen pixel and earns PushPlay's TV label. Settings has no Graphics row: Word Rally draws the same at every quality.
 - 1.3.0: new menus, built for a phone first. Home is four big colour tiles (tap one to play alone) with Play with friends, Settings and, inside the launcher, Quit to library beneath. Friends is one screen: host a room or join an open one. The host picks the first game in the room and the next one straight from the results. On a tall screen the pause menu is a sheet at the bottom. Menus are drawn in the game's own style: the main action is yellow, and a focus ring shows only for a controller or keyboard.
 - 1.2.0: Lockword is one three-minute race through the same list of hidden words for everyone, each at their own pace: a solved word scores 20 plus 5 per unused guess, a missed or skipped word costs 10. The music loop is removed for now.
 - 1.1.0: no button-prompt row on any screen; Tangle and Petal show points won, the value of the word being traced and refusals over the board, with the running score beside it; tiles flash green or shake red; "N of M words" progress; tap or click a game card to play it alone; the title menu leaves room for Quit to library; a short vibration on a scored word on phones.
