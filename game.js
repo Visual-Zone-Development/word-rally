@@ -260,6 +260,11 @@ function buildMenus() {
     width: Math.min(700, V.w - 64),
     extra: [{ id: 'name', label: 'Your name online', type: 'choice', value: settings.data.name, options: NAMES.map((label, value) => ({ value, label })) }]
   })
+  // The runtime's settings screen has a Graphics row (settings.data.quality). Word Rally draws the
+  // same at every quality (a slow device, such as a TV, already gets one device pixel per CSS pixel
+  // from fitCanvas), so the row would change nothing. Drop it.
+  const quality = settingsScreen.menu.items.findIndex((i) => i.id === 'quality')
+  if (quality >= 0) settingsScreen.menu.items.splice(quality, 1)
 }
 /** Playing with friends, one screen: host a room, or join one of the open ones. Rebuilt only when the list changes. */
 function lobbyMenu() {
